@@ -16,7 +16,7 @@
   <img alt="Dependencies: none" src="https://img.shields.io/badge/dependencies-none-brightgreen">
 </p>
 
-> **Status: early development.** Version 1.0.0 has not been released yet.
+> **Ready to use on Windows 10 and 11.** [Download the latest Dosteer.exe](https://github.com/dogukansahil/Dosteer/releases/latest): one file, install it or just run it.
 
 ## What it is and why
 
@@ -30,9 +30,9 @@ Dosteer turns a game controller into a complete input device for the desktop. It
 
 ## Features
 
-- **Pointer and smooth scrolling.** The left stick moves the pointer with a dead zone, a response curve, gentle acceleration and a precision trigger for fine work. A pointer magnet draws it onto buttons and links when you aim slowly and stays out of the way when you move fast. The right stick scrolls vertically and horizontally, in fractions of a notch if you like.
+- **Pointer and smooth scrolling.** The left stick moves the pointer with a dead zone, a response curve, gentle acceleration and an optional precision button for fine work. A pointer magnet draws it onto buttons and links when you aim slowly and stays out of the way when you move fast. The right stick scrolls vertically and horizontally, in fractions of a notch if you like.
 - **Flower keyboard.** An on-screen keyboard you type on with the stick and the four face buttons: the stick picks one of eight petals, a face button types one of its four characters. Common letters sit in the easiest positions. It types into the current app as Unicode text, has English and Turkish layouts, a symbols layer and optional word suggestions.
-- **Radial command menu.** Hold a trigger, aim a stick at a slice, release to run it: copy, paste, undo, redo, close window, screenshot, task view, show desktop. Eight slots, all editable.
+- **Radial command menu.** Hold `west`, aim a stick at a slice, release to run it: copy, paste, undo, redo, close window, screenshot, task view, show desktop. Eight slots, all editable.
 - **Window switcher.** A grid of your open windows with live thumbnails; move, switch or close from the controller.
 - **Shows you the buttons.** On first start a controls guide draws the controller with what every button does; `back` + `start` brings it back.
 - **Tabs and windows first.** The shoulder buttons click like a mouse, the triggers switch tabs, the d-pad is the arrow keys, and `lb` with the d-pad sizes the window: full, half, quarter or back to normal. The window in front gets a thin outline for two seconds after every switch and the new title appears briefly, so you always know where you are.
@@ -63,7 +63,7 @@ Buttons are named by position: south, east, west and north are the four face but
 | Hold `lb`, then the d-pad | Window size: up full, down normal, left / right half, two directions a quarter |
 | Hold `back`, then another button | Windows: `lb` / `rb` switch windows, full screen, close, move to another monitor |
 | Hold `rt`, then another button | Tabs and pages: new, close, reopen tab, reload, back, forward, Page Up / Down |
-| Hold `lt`, then another button | Media: volume, play / pause, mute, track or seek, video full screen |
+| Hold `lt`, then another button | Media: volume, play / pause, mute, previous / next track (in a browser also video full screen) |
 
 Hold any of these layer buttons for a moment and a panel shows what every button does with it.
 
@@ -89,8 +89,8 @@ The About page of the settings window installs, updates or uninstalls the progra
 You need the Microsoft C++ Build Tools (MSVC) and nothing else.
 
 ```bat
-build.bat          rem debug build
-build.bat release  rem optimised build: build\windows\Dosteer.exe
+build.bat          rem optimised build: build\windows\Dosteer.exe
+build.bat debug    rem the same with debug information
 build.bat test     rem run the portable core tests
 build.bat cover    rem redraw docs\images\cover.png (tools\mkcover.c)
 ```

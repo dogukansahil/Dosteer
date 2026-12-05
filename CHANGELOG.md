@@ -10,7 +10,7 @@ Dosteer uses [Semantic Versioning](https://semver.org/) in the form `MAJOR.MINOR
 - **MINOR** (`1.0.1` to `1.1.0`): new features that keep existing settings and bindings working.
 - **MAJOR** (`1.4.2` to `2.0.0`): changes that break something users rely on, such as the settings format.
 
-Every change that reaches `main` after 1.0.0 bumps the number according to the rules above. Changes are listed under *Unreleased* first; a release moves those entries under a new version heading, updates the numbers in `src/version.h` and the resource script, and is tagged `vMAJOR.MINOR.PATCH`. The CI then publishes `Dosteer.exe` and its SHA-256 checksum for that tag, with this file's section for that version as the release notes.
+Every change to the program after 1.0.0 bumps the number according to the rules above; changes to documentation only (README, docs) go to `main` without a new version. Changes are listed under *Unreleased* first; a release moves those entries under a new version heading, updates the numbers in `src/version.h` and the resource script, and is tagged `vMAJOR.MINOR.PATCH`. The CI then publishes `Dosteer.exe` and its SHA-256 checksum for that tag, with this file's section for that version as the release notes.
 
 ## [Unreleased]
 
